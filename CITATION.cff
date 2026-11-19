@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your research or trading tools, please cite it and star the repository."
+title: "XAUUSD Tick Data 2024 — Free Gold Tick-by-Tick Historical Dataset (Complete Leap Year)"
+type: dataset
+authors:
+  - alias: Touhid-HZ
+repository-code: "https://github.com/Touhid-HZ/xauusd-tick-data-2024"
+abstract: >-
+  Complete tick-by-tick historical data for spot gold (XAU/USD) covering the
+  full 2024 calendar year (January 1 to December 31, leap year), sourced from
+  Dukascopy Bank SA's public data feed. 56.2 million ticks with UTC
+  millisecond timestamps, bid/ask prices and volumes, delivered as
+  53 weekly gzip CSVs plus daily OHLCV aggregates.
+keywords:
+  - XAUUSD
+  - gold
+  - tick-data
+  - 2024
+  - historical-data
+  - dukascopy
+  - forex
+  - backtesting
+  - quantitative-finance
+  - dataset
+  - metatrader
+  - pandas
+license: MIT
+committers:
+  - alias: Touhid-HZ

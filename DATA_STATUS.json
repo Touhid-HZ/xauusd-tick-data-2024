@@ -1,0 +1,591 @@
+{
+ "dataset": "XAUUSD tick-by-tick historical data (2024) \u2014 spot gold vs US dollar",
+ "instrument": "XAUUSD (Spot Gold / US Dollar, OTC)",
+ "source": "Dukascopy Bank SA public data feed (https://datafeed.dukascopy.com), decoded via dukascopy-node + custom decoder, cross-validated row-by-row",
+ "timezone": "UTC (GMT)",
+ "schema": {
+  "timestamp": "string, UTC, 'YYYY-MM-DD HH:MM:SS.mmm' (millisecond precision)",
+  "ask": "float, USD per troy ounce, 3 decimals",
+  "bid": "float, USD per troy ounce, 3 decimals",
+  "ask_volume": "float, millions of units (Dukascopy convention)",
+  "bid_volume": "float, millions of units (Dukascopy convention)"
+ },
+ "generated_at_utc": "2026-11-19 06:59:33",
+ "coverage": {
+  "from": "2024-01-01",
+  "to_exclusive": "2025-01-01",
+  "first_tick_utc": "2024-01-01 23:00:00.312",
+  "last_tick_utc": "2024-12-31 21:58:55.257"
+ },
+ "totals": {
+  "ticks": 56217145,
+  "days_with_ticks": 313,
+  "weekdays_with_ticks": 261,
+  "sundays_with_ticks": 52,
+  "weekly_files": 53,
+  "compressed_bytes": 424096072,
+  "compressed_mb": 424.1
+ },
+ "price_range_usd_per_oz": {
+  "low": 1984.3,
+  "high": 2790.155
+ },
+ "years": {
+  "2024": {
+   "coverage": {
+    "from": "2024-01-01",
+    "to_exclusive": "2025-01-01",
+    "first_tick_utc": "2024-01-01 23:00:00.312",
+    "last_tick_utc": "2024-12-31 21:58:55.257"
+   },
+   "totals": {
+    "ticks": 56217145,
+    "days_with_ticks": 313,
+    "weekdays_with_ticks": 261,
+    "sundays_with_ticks": 52,
+    "weekly_files": 53,
+    "compressed_bytes": 424096072,
+    "compressed_mb": 424.1
+   },
+   "price_range_usd_per_oz": {
+    "low": 1984.3,
+    "high": 2790.155
+   },
+   "daily_ohlcv": "data/daily/XAUUSD_2024_daily_ohlcv.csv",
+   "files": [
+    {
+     "file": "XAUUSD_2024_w01.csv.gz",
+     "week": 1,
+     "date_from": "2024-01-01",
+     "date_to_exclusive": "2024-01-08",
+     "rows": 595714,
+     "compressed_bytes": 4503309,
+     "first_tick_utc": "2024-01-01 23:00:00.312",
+     "last_tick_utc": "2024-01-07 23:59:55.959"
+    },
+    {
+     "file": "XAUUSD_2024_w02.csv.gz",
+     "week": 2,
+     "date_from": "2024-01-08",
+     "date_to_exclusive": "2024-01-15",
+     "rows": 765691,
+     "compressed_bytes": 5776717,
+     "first_tick_utc": "2024-01-08 00:00:00.071",
+     "last_tick_utc": "2024-01-14 23:59:59.922"
+    },
+    {
+     "file": "XAUUSD_2024_w03.csv.gz",
+     "week": 3,
+     "date_from": "2024-01-15",
+     "date_to_exclusive": "2024-01-22",
+     "rows": 679222,
+     "compressed_bytes": 5088029,
+     "first_tick_utc": "2024-01-15 00:00:00.124",
+     "last_tick_utc": "2024-01-21 23:59:59.835"
+    },
+    {
+     "file": "XAUUSD_2024_w04.csv.gz",
+     "week": 4,
+     "date_from": "2024-01-22",
+     "date_to_exclusive": "2024-01-29",
+     "rows": 636802,
+     "compressed_bytes": 4801670,
+     "first_tick_utc": "2024-01-22 00:00:00.087",
+     "last_tick_utc": "2024-01-28 23:59:58.028"
+    },
+    {
+     "file": "XAUUSD_2024_w05.csv.gz",
+     "week": 5,
+     "date_from": "2024-01-29",
+     "date_to_exclusive": "2024-02-05",
+     "rows": 693313,
+     "compressed_bytes": 5205359,
+     "first_tick_utc": "2024-01-29 00:00:00.087",
+     "last_tick_utc": "2024-02-04 23:59:59.528"
+    },
+    {
+     "file": "XAUUSD_2024_w06.csv.gz",
+     "week": 6,
+     "date_from": "2024-02-05",
+     "date_to_exclusive": "2024-02-12",
+     "rows": 538808,
+     "compressed_bytes": 4054280,
+     "first_tick_utc": "2024-02-05 00:00:00.082",
+     "last_tick_utc": "2024-02-11 23:59:57.400"
+    },
+    {
+     "file": "XAUUSD_2024_w07.csv.gz",
+     "week": 7,
+     "date_from": "2024-02-12",
+     "date_to_exclusive": "2024-02-19",
+     "rows": 480339,
+     "compressed_bytes": 3638494,
+     "first_tick_utc": "2024-02-12 00:00:00.211",
+     "last_tick_utc": "2024-02-18 23:59:52.086"
+    },
+    {
+     "file": "XAUUSD_2024_w08.csv.gz",
+     "week": 8,
+     "date_from": "2024-02-19",
+     "date_to_exclusive": "2024-02-26",
+     "rows": 435011,
+     "compressed_bytes": 3295093,
+     "first_tick_utc": "2024-02-19 00:00:00.056",
+     "last_tick_utc": "2024-02-25 23:59:57.076"
+    },
+    {
+     "file": "XAUUSD_2024_w09.csv.gz",
+     "week": 9,
+     "date_from": "2024-02-26",
+     "date_to_exclusive": "2024-03-04",
+     "rows": 487633,
+     "compressed_bytes": 3662620,
+     "first_tick_utc": "2024-02-26 00:00:00.089",
+     "last_tick_utc": "2024-03-03 23:59:59.738"
+    },
+    {
+     "file": "XAUUSD_2024_w10.csv.gz",
+     "week": 10,
+     "date_from": "2024-03-04",
+     "date_to_exclusive": "2024-03-11",
+     "rows": 749858,
+     "compressed_bytes": 5723197,
+     "first_tick_utc": "2024-03-04 00:00:00.091",
+     "last_tick_utc": "2024-03-10 23:59:59.225"
+    },
+    {
+     "file": "XAUUSD_2024_w11.csv.gz",
+     "week": 11,
+     "date_from": "2024-03-11",
+     "date_to_exclusive": "2024-03-18",
+     "rows": 619499,
+     "compressed_bytes": 4724764,
+     "first_tick_utc": "2024-03-11 00:00:00.230",
+     "last_tick_utc": "2024-03-17 23:59:57.184"
+    },
+    {
+     "file": "XAUUSD_2024_w12.csv.gz",
+     "week": 12,
+     "date_from": "2024-03-18",
+     "date_to_exclusive": "2024-03-25",
+     "rows": 670612,
+     "compressed_bytes": 5112129,
+     "first_tick_utc": "2024-03-18 00:00:00.197",
+     "last_tick_utc": "2024-03-24 23:59:59.540"
+    },
+    {
+     "file": "XAUUSD_2024_w13.csv.gz",
+     "week": 13,
+     "date_from": "2024-03-25",
+     "date_to_exclusive": "2024-04-01",
+     "rows": 566967,
+     "compressed_bytes": 4329132,
+     "first_tick_utc": "2024-03-25 00:00:00.095",
+     "last_tick_utc": "2024-03-31 23:59:59.620"
+    },
+    {
+     "file": "XAUUSD_2024_w14.csv.gz",
+     "week": 14,
+     "date_from": "2024-04-01",
+     "date_to_exclusive": "2024-04-08",
+     "rows": 949755,
+     "compressed_bytes": 7391244,
+     "first_tick_utc": "2024-04-01 00:00:00.072",
+     "last_tick_utc": "2024-04-07 23:59:58.864"
+    },
+    {
+     "file": "XAUUSD_2024_w15.csv.gz",
+     "week": 15,
+     "date_from": "2024-04-08",
+     "date_to_exclusive": "2024-04-15",
+     "rows": 1341429,
+     "compressed_bytes": 10396712,
+     "first_tick_utc": "2024-04-08 00:00:00.122",
+     "last_tick_utc": "2024-04-14 23:59:59.951"
+    },
+    {
+     "file": "XAUUSD_2024_w16.csv.gz",
+     "week": 16,
+     "date_from": "2024-04-15",
+     "date_to_exclusive": "2024-04-22",
+     "rows": 1398746,
+     "compressed_bytes": 10813325,
+     "first_tick_utc": "2024-04-15 00:00:00.103",
+     "last_tick_utc": "2024-04-21 23:59:59.471"
+    },
+    {
+     "file": "XAUUSD_2024_w17.csv.gz",
+     "week": 17,
+     "date_from": "2024-04-22",
+     "date_to_exclusive": "2024-04-29",
+     "rows": 1157890,
+     "compressed_bytes": 9049360,
+     "first_tick_utc": "2024-04-22 00:00:00.177",
+     "last_tick_utc": "2024-04-28 23:59:56.519"
+    },
+    {
+     "file": "XAUUSD_2024_w18.csv.gz",
+     "week": 18,
+     "date_from": "2024-04-29",
+     "date_to_exclusive": "2024-05-06",
+     "rows": 1048521,
+     "compressed_bytes": 8131118,
+     "first_tick_utc": "2024-04-29 00:00:00.082",
+     "last_tick_utc": "2024-05-05 23:59:59.902"
+    },
+    {
+     "file": "XAUUSD_2024_w19.csv.gz",
+     "week": 19,
+     "date_from": "2024-05-06",
+     "date_to_exclusive": "2024-05-13",
+     "rows": 907611,
+     "compressed_bytes": 7031582,
+     "first_tick_utc": "2024-05-06 00:00:00.103",
+     "last_tick_utc": "2024-05-12 23:59:59.899"
+    },
+    {
+     "file": "XAUUSD_2024_w20.csv.gz",
+     "week": 20,
+     "date_from": "2024-05-13",
+     "date_to_exclusive": "2024-05-20",
+     "rows": 1104932,
+     "compressed_bytes": 8365316,
+     "first_tick_utc": "2024-05-13 00:00:00.100",
+     "last_tick_utc": "2024-05-19 23:59:57.502"
+    },
+    {
+     "file": "XAUUSD_2024_w21.csv.gz",
+     "week": 21,
+     "date_from": "2024-05-20",
+     "date_to_exclusive": "2024-05-27",
+     "rows": 1318791,
+     "compressed_bytes": 10039499,
+     "first_tick_utc": "2024-05-20 00:00:00.112",
+     "last_tick_utc": "2024-05-26 23:59:56.588"
+    },
+    {
+     "file": "XAUUSD_2024_w22.csv.gz",
+     "week": 22,
+     "date_from": "2024-05-27",
+     "date_to_exclusive": "2024-06-03",
+     "rows": 1084833,
+     "compressed_bytes": 8202790,
+     "first_tick_utc": "2024-05-27 00:00:00.200",
+     "last_tick_utc": "2024-06-02 23:59:59.577"
+    },
+    {
+     "file": "XAUUSD_2024_w23.csv.gz",
+     "week": 23,
+     "date_from": "2024-06-03",
+     "date_to_exclusive": "2024-06-10",
+     "rows": 1273530,
+     "compressed_bytes": 9777193,
+     "first_tick_utc": "2024-06-03 00:00:00.231",
+     "last_tick_utc": "2024-06-09 23:59:57.206"
+    },
+    {
+     "file": "XAUUSD_2024_w24.csv.gz",
+     "week": 24,
+     "date_from": "2024-06-10",
+     "date_to_exclusive": "2024-06-17",
+     "rows": 1176910,
+     "compressed_bytes": 9011403,
+     "first_tick_utc": "2024-06-10 00:00:00.069",
+     "last_tick_utc": "2024-06-16 23:59:58.674"
+    },
+    {
+     "file": "XAUUSD_2024_w25.csv.gz",
+     "week": 25,
+     "date_from": "2024-06-17",
+     "date_to_exclusive": "2024-06-24",
+     "rows": 1005647,
+     "compressed_bytes": 7578612,
+     "first_tick_utc": "2024-06-17 00:00:00.079",
+     "last_tick_utc": "2024-06-23 23:59:59.492"
+    },
+    {
+     "file": "XAUUSD_2024_w26.csv.gz",
+     "week": 26,
+     "date_from": "2024-06-24",
+     "date_to_exclusive": "2024-07-01",
+     "rows": 1177827,
+     "compressed_bytes": 8837489,
+     "first_tick_utc": "2024-06-24 00:00:00.125",
+     "last_tick_utc": "2024-06-30 23:59:59.978"
+    },
+    {
+     "file": "XAUUSD_2024_w27.csv.gz",
+     "week": 27,
+     "date_from": "2024-07-01",
+     "date_to_exclusive": "2024-07-08",
+     "rows": 1031098,
+     "compressed_bytes": 7793337,
+     "first_tick_utc": "2024-07-01 00:00:00.029",
+     "last_tick_utc": "2024-07-07 23:59:58.557"
+    },
+    {
+     "file": "XAUUSD_2024_w28.csv.gz",
+     "week": 28,
+     "date_from": "2024-07-08",
+     "date_to_exclusive": "2024-07-15",
+     "rows": 1175207,
+     "compressed_bytes": 8842503,
+     "first_tick_utc": "2024-07-08 00:00:00.165",
+     "last_tick_utc": "2024-07-14 23:59:58.864"
+    },
+    {
+     "file": "XAUUSD_2024_w29.csv.gz",
+     "week": 29,
+     "date_from": "2024-07-15",
+     "date_to_exclusive": "2024-07-22",
+     "rows": 1342165,
+     "compressed_bytes": 9993937,
+     "first_tick_utc": "2024-07-15 00:00:00.121",
+     "last_tick_utc": "2024-07-21 23:59:59.277"
+    },
+    {
+     "file": "XAUUSD_2024_w30.csv.gz",
+     "week": 30,
+     "date_from": "2024-07-22",
+     "date_to_exclusive": "2024-07-29",
+     "rows": 1339695,
+     "compressed_bytes": 9976358,
+     "first_tick_utc": "2024-07-22 00:00:00.080",
+     "last_tick_utc": "2024-07-28 23:59:59.989"
+    },
+    {
+     "file": "XAUUSD_2024_w31.csv.gz",
+     "week": 31,
+     "date_from": "2024-07-29",
+     "date_to_exclusive": "2024-08-05",
+     "rows": 1468073,
+     "compressed_bytes": 10933643,
+     "first_tick_utc": "2024-07-29 00:00:00.091",
+     "last_tick_utc": "2024-08-04 23:59:59.965"
+    },
+    {
+     "file": "XAUUSD_2024_w32.csv.gz",
+     "week": 32,
+     "date_from": "2024-08-05",
+     "date_to_exclusive": "2024-08-12",
+     "rows": 1652613,
+     "compressed_bytes": 12505562,
+     "first_tick_utc": "2024-08-05 00:00:00.016",
+     "last_tick_utc": "2024-08-11 23:59:57.467"
+    },
+    {
+     "file": "XAUUSD_2024_w33.csv.gz",
+     "week": 33,
+     "date_from": "2024-08-12",
+     "date_to_exclusive": "2024-08-19",
+     "rows": 1218162,
+     "compressed_bytes": 9057849,
+     "first_tick_utc": "2024-08-12 00:00:00.078",
+     "last_tick_utc": "2024-08-18 23:59:59.920"
+    },
+    {
+     "file": "XAUUSD_2024_w34.csv.gz",
+     "week": 34,
+     "date_from": "2024-08-19",
+     "date_to_exclusive": "2024-08-26",
+     "rows": 1234699,
+     "compressed_bytes": 9207644,
+     "first_tick_utc": "2024-08-19 00:00:00.022",
+     "last_tick_utc": "2024-08-25 23:59:59.746"
+    },
+    {
+     "file": "XAUUSD_2024_w35.csv.gz",
+     "week": 35,
+     "date_from": "2024-08-26",
+     "date_to_exclusive": "2024-09-02",
+     "rows": 1181957,
+     "compressed_bytes": 8792733,
+     "first_tick_utc": "2024-08-26 00:00:00.099",
+     "last_tick_utc": "2024-09-01 23:59:57.864"
+    },
+    {
+     "file": "XAUUSD_2024_w36.csv.gz",
+     "week": 36,
+     "date_from": "2024-09-02",
+     "date_to_exclusive": "2024-09-09",
+     "rows": 1052564,
+     "compressed_bytes": 7945137,
+     "first_tick_utc": "2024-09-02 00:00:00.175",
+     "last_tick_utc": "2024-09-08 23:59:59.475"
+    },
+    {
+     "file": "XAUUSD_2024_w37.csv.gz",
+     "week": 37,
+     "date_from": "2024-09-09",
+     "date_to_exclusive": "2024-09-16",
+     "rows": 1188919,
+     "compressed_bytes": 8964542,
+     "first_tick_utc": "2024-09-09 00:00:00.079",
+     "last_tick_utc": "2024-09-15 23:59:59.244"
+    },
+    {
+     "file": "XAUUSD_2024_w38.csv.gz",
+     "week": 38,
+     "date_from": "2024-09-16",
+     "date_to_exclusive": "2024-09-23",
+     "rows": 1218798,
+     "compressed_bytes": 9217542,
+     "first_tick_utc": "2024-09-16 00:00:00.100",
+     "last_tick_utc": "2024-09-22 23:59:59.873"
+    },
+    {
+     "file": "XAUUSD_2024_w39.csv.gz",
+     "week": 39,
+     "date_from": "2024-09-23",
+     "date_to_exclusive": "2024-09-30",
+     "rows": 1385448,
+     "compressed_bytes": 10527060,
+     "first_tick_utc": "2024-09-23 00:00:00.179",
+     "last_tick_utc": "2024-09-29 23:59:59.353"
+    },
+    {
+     "file": "XAUUSD_2024_w40.csv.gz",
+     "week": 40,
+     "date_from": "2024-09-30",
+     "date_to_exclusive": "2024-10-07",
+     "rows": 1155510,
+     "compressed_bytes": 8712386,
+     "first_tick_utc": "2024-09-30 00:00:00.060",
+     "last_tick_utc": "2024-10-06 23:59:59.418"
+    },
+    {
+     "file": "XAUUSD_2024_w41.csv.gz",
+     "week": 41,
+     "date_from": "2024-10-07",
+     "date_to_exclusive": "2024-10-14",
+     "rows": 1183874,
+     "compressed_bytes": 8918086,
+     "first_tick_utc": "2024-10-07 00:00:00.228",
+     "last_tick_utc": "2024-10-13 23:59:59.868"
+    },
+    {
+     "file": "XAUUSD_2024_w42.csv.gz",
+     "week": 42,
+     "date_from": "2024-10-14",
+     "date_to_exclusive": "2024-10-21",
+     "rows": 1129269,
+     "compressed_bytes": 8447577,
+     "first_tick_utc": "2024-10-14 00:00:00.228",
+     "last_tick_utc": "2024-10-20 23:59:59.305"
+    },
+    {
+     "file": "XAUUSD_2024_w43.csv.gz",
+     "week": 43,
+     "date_from": "2024-10-21",
+     "date_to_exclusive": "2024-10-28",
+     "rows": 1309195,
+     "compressed_bytes": 9838878,
+     "first_tick_utc": "2024-10-21 00:00:00.161",
+     "last_tick_utc": "2024-10-27 23:59:59.658"
+    },
+    {
+     "file": "XAUUSD_2024_w44.csv.gz",
+     "week": 44,
+     "date_from": "2024-10-28",
+     "date_to_exclusive": "2024-11-04",
+     "rows": 1344956,
+     "compressed_bytes": 10106446,
+     "first_tick_utc": "2024-10-28 00:00:00.061",
+     "last_tick_utc": "2024-11-03 23:59:59.673"
+    },
+    {
+     "file": "XAUUSD_2024_w45.csv.gz",
+     "week": 45,
+     "date_from": "2024-11-04",
+     "date_to_exclusive": "2024-11-11",
+     "rows": 1506659,
+     "compressed_bytes": 11351461,
+     "first_tick_utc": "2024-11-04 00:00:00.076",
+     "last_tick_utc": "2024-11-10 23:59:59.714"
+    },
+    {
+     "file": "XAUUSD_2024_w46.csv.gz",
+     "week": 46,
+     "date_from": "2024-11-11",
+     "date_to_exclusive": "2024-11-18",
+     "rows": 1497985,
+     "compressed_bytes": 11420947,
+     "first_tick_utc": "2024-11-11 00:00:00.267",
+     "last_tick_utc": "2024-11-17 23:59:59.739"
+    },
+    {
+     "file": "XAUUSD_2024_w47.csv.gz",
+     "week": 47,
+     "date_from": "2024-11-18",
+     "date_to_exclusive": "2024-11-25",
+     "rows": 1366165,
+     "compressed_bytes": 10250115,
+     "first_tick_utc": "2024-11-18 00:00:00.372",
+     "last_tick_utc": "2024-11-24 23:59:58.337"
+    },
+    {
+     "file": "XAUUSD_2024_w48.csv.gz",
+     "week": 48,
+     "date_from": "2024-11-25",
+     "date_to_exclusive": "2024-12-02",
+     "rows": 1284008,
+     "compressed_bytes": 9707044,
+     "first_tick_utc": "2024-11-25 00:00:00.250",
+     "last_tick_utc": "2024-12-01 23:59:59.538"
+    },
+    {
+     "file": "XAUUSD_2024_w49.csv.gz",
+     "week": 49,
+     "date_from": "2024-12-02",
+     "date_to_exclusive": "2024-12-09",
+     "rows": 1303841,
+     "compressed_bytes": 9597186,
+     "first_tick_utc": "2024-12-02 00:00:00.040",
+     "last_tick_utc": "2024-12-08 23:59:59.266"
+    },
+    {
+     "file": "XAUUSD_2024_w50.csv.gz",
+     "week": 50,
+     "date_from": "2024-12-09",
+     "date_to_exclusive": "2024-12-16",
+     "rows": 1378875,
+     "compressed_bytes": 10047254,
+     "first_tick_utc": "2024-12-09 00:00:00.070",
+     "last_tick_utc": "2024-12-15 23:59:57.781"
+    },
+    {
+     "file": "XAUUSD_2024_w51.csv.gz",
+     "week": 51,
+     "date_from": "2024-12-16",
+     "date_to_exclusive": "2024-12-23",
+     "rows": 1321635,
+     "compressed_bytes": 9609336,
+     "first_tick_utc": "2024-12-16 00:00:00.142",
+     "last_tick_utc": "2024-12-22 23:59:59.940"
+    },
+    {
+     "file": "XAUUSD_2024_w52.csv.gz",
+     "week": 52,
+     "date_from": "2024-12-23",
+     "date_to_exclusive": "2024-12-30",
+     "rows": 697042,
+     "compressed_bytes": 5004730,
+     "first_tick_utc": "2024-12-23 00:00:00.144",
+     "last_tick_utc": "2024-12-29 23:59:58.853"
+    },
+    {
+     "file": "XAUUSD_2024_w53.csv.gz",
+     "week": 53,
+     "date_from": "2024-12-30",
+     "date_to_exclusive": "2025-01-01",
+     "rows": 382842,
+     "compressed_bytes": 2786343,
+     "first_tick_utc": "2024-12-30 00:00:00.691",
+     "last_tick_utc": "2024-12-31 21:58:55.257"
+    }
+   ]
+  }
+ },
+ "update_policy": "final \u2014 calendar year 2024 is complete; the dataset is immutable",
+ "license": "MIT (code and packaging); data belongs to its original source and is provided as-is for research/education"
+}
